@@ -1,6 +1,6 @@
 cask "lyrisland" do
-  version "0.7.3"
-  sha256 "2e2663f8d6dd04ead3907a24fc934fe008d665c8962ddce42737382d260b2059"
+  version "0.7.4"
+  sha256 "2285b493d14c3ec482ec5be775a891dff58e44e8bb64d124b02b84317e1524aa"
 
   url "https://github.com/EurFelux/Lyrisland/releases/download/v#{version}/Lyrisland-#{version}.zip"
   name "Lyrisland"
